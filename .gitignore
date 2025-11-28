@@ -1,0 +1,9 @@
+# Datos reales de MySQL/MariaDB → NUNCA versionar
+db/
+db/*
+
+# Por si acaso
+data/
+*.pid
+*.err
+*.log
